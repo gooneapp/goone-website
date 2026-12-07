@@ -5,12 +5,14 @@ import Footer from './Footer';
 import ScrollToTop from '@/components/ScrollToTop';
 import { FaWhatsapp } from 'react-icons/fa';
 import { whatsappLink } from '@/lib/company';
+import { ScrollProgress } from '@/components/agency/motion';
 
 export default function Layout() {
   const location = useLocation();
 
   return (
     <div className="flex min-h-screen flex-col relative">
+      <ScrollProgress />
       <Navbar />
       <ScrollToTop />
       <main className="flex-1">

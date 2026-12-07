@@ -77,7 +77,7 @@ export default function CaseStudy() {
       </Section>
 
       {project.demoUrl && (
-        <Section className="border-t bg-muted/30">
+        <Section id="preview" className="border-t bg-muted/30">
           <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
             <div>
               <h2 className="text-2xl font-bold">Interactive design preview</h2>

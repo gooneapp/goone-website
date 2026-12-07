@@ -79,7 +79,7 @@ export function CTABand({ title = 'Have an idea? Let’s talk about it.', desc =
 }) {
   return (
     <Section>
-      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary via-primary to-secondary p-10 md:p-16 text-primary-foreground shadow-xl">
+      <div className="cta-sheen relative overflow-hidden rounded-3xl p-10 md:p-16 text-primary-foreground shadow-xl">
         <div className="relative max-w-2xl">
           <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight">{title}</h2>
           <p className="mt-4 text-lg text-primary-foreground/85">{desc}</p>
