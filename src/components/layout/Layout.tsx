@@ -4,6 +4,7 @@ import Navbar from '@/components/layout/Navbar';
 import Footer from './Footer';
 import ScrollToTop from '@/components/ScrollToTop';
 import { FaWhatsapp } from 'react-icons/fa';
+import { whatsappLink } from '@/lib/company';
 
 export default function Layout() {
   const location = useLocation();
@@ -29,7 +30,7 @@ export default function Layout() {
       
       {/* Floating WhatsApp Button */}
       <a 
-        href="https://wa.me/916374127764" 
+        href={whatsappLink()}
         target="_blank" 
         rel="noreferrer"
         className="fixed bottom-6 right-6 md:bottom-8 md:right-8 z-[99] flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition-transform hover:scale-110 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-[#25D366] focus:ring-offset-2"
